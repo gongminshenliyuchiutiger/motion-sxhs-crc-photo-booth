@@ -1,1 +1,1 @@
-# motion-sxhs-crc-photo-booth
+# motion-sxhs-photo-booth
